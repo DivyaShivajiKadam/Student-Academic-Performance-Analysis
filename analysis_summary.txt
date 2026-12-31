@@ -1,0 +1,13 @@
+
+DATA ANALYSIS SUMMARY
+---------------------
+Dataset: UCI Student Performance (Mathematics)
+
+1. The cleaned dataset contains 649 student records.
+2. The average final mathematics grade (G3) is 11.91; the median is 12.00.
+3. The average number of absences is 3.66.
+4. The correlation between second-period grade (G2) and final grade (G3) is 0.92.
+5. Study-time category 3 has the highest average final grade (13.23) among the study-time categories in this dataset.
+
+Interpretation:
+The descriptive statistics and charts help show how grades are distributed and how selected factors relate to final results. Correlation describes association, not cause. The dataset is observational, so these results do not prove that one factor causes a higher or lower grade.
